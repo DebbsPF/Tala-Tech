@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tala Tech — Gadgets that shine</title>
+    <meta
+      name="description"
+      content="Tala Tech: shop headphones, smartwatches, phones, laptops, cameras and gaming gear with nationwide delivery in the Philippines."
+    />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header id="site-header"></header>
+
+    <main id="main">
+      <!-- HERO -->
+      <!-- <section class="hero container" aria-labelledby="hero-title">
+        <div class="hero-card">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <span data-icon="sparkles"></span> Year-End Sale · up to 18% off
+            </p>
+            <h1 id="hero-title">Tech that makes every day <em>shine</em>.</h1>
+            <p class="lead">
+              Headphones, smartwatches, phones and laptops picked for Filipino
+              students, creators and professionals, with nationwide delivery and
+              a 1-year Tala Care warranty.
+            </p>
+            <div class="hero-ctas">
+              <a href="catalog.html" class="btn btn-dark btn-lg"
+                >Shop all gadgets <span data-icon="arrowRight"></span
+              ></a>
+              <a href="catalog.html?deals=1" class="btn btn-outline btn-lg"
+                >View deals</a
+              >
+            </div>
+            <div class="hero-stats" aria-label="Store highlights">
+              <div><strong>22</strong><span>curated gadgets</span></div>
+              <div><strong>4.6★</strong><span>average rating</span></div>
+              <div>
+                <strong>3–5 days</strong><span>nationwide delivery</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-media">
+            <img
+              src="https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?auto=format&fit=crop&w=1200&h=1000&q=75"
+              alt="A clean desk setup with a laptop and monitor"
+              onerror="
+                this.onerror = null;
+                this.src = 'assets/product-fallback.svg';
+              "
+            />
+            <a
+              class="hero-float"
+              id="hero-float"
+              href="product.html?id=aurora-anc-headphones"
+            ></a>
+          </div>
+        </div>
+
+        <ul class="trust" aria-label="Why shop with us">
+          <li class="trust-item">
+            <span class="trust-ico" data-icon="truck"></span>
+            <div>
+              <strong>Free delivery</strong><span>On orders ₱5,000 and up</span>
+            </div>
+          </li>
+          <li class="trust-item">
+            <span class="trust-ico" data-icon="shield"></span>
+            <div>
+              <strong>Tala Care warranty</strong
+              ><span>1–2 years on every gadget</span>
+            </div>
+          </li>
+          <li class="trust-item">
+            <span class="trust-ico" data-icon="refresh"></span>
+            <div>
+              <strong>7-day easy returns</strong
+              ><span>Hassle-free replacements</span>
+            </div>
+          </li>
+          <li class="trust-item">
+            <span class="trust-ico" data-icon="cash"></span>
+            <div>
+              <strong>Cash on Delivery</strong
+              ><span>Plus e-wallet, card & bank</span>
+            </div>
+          </li>
+        </ul>
+      </section> -->
+
+      <!-- CATEGORIES -->
+      <section class="section container" aria-labelledby="cat-title">
+        <div class="section-head">
+          <div>
+            <h2 id="cat-title">Shop by category</h2>
+            <p>
+              Find exactly what you need, from everyday essentials to creator
+              gear.
+            </p>
+          </div>
+          <a href="catalog.html" class="link-arrow"
+            >Browse all <span data-icon="arrowRight"></span
+          ></a>
+        </div>
+        <div class="cat-grid" id="cat-grid"></div>
+      </section>
+
+      <!-- FEATURED -->
+      <section
+        class="section container"
+        aria-labelledby="featured-title"
+        style="padding-top: 0"
+      >
+        <div class="section-head">
+          <div>
+            <h2 id="featured-title">Featured products</h2>
+            <p>Hand-picked bestsellers and fresh arrivals.</p>
+          </div>
+          <div
+            class="pill-tabs"
+            role="tablist"
+            aria-label="Product collections"
+            id="featured-tabs"
+          >
+            <button
+              role="tab"
+              aria-selected="true"
+              data-tab="featured"
+              id="tab-featured"
+              aria-controls="featured-grid"
+            >
+              Featured
+            </button>
+            <button
+              role="tab"
+              aria-selected="false"
+              data-tab="new"
+              id="tab-new"
+              aria-controls="featured-grid"
+              tabindex="-1"
+            >
+              New
+            </button>
+            <button
+              role="tab"
+              aria-selected="false"
+              data-tab="top"
+              id="tab-top"
+              aria-controls="featured-grid"
+              tabindex="-1"
+            >
+              Top rated
+            </button>
+          </div>
+        </div>
+        <div
+          class="product-grid"
+          id="featured-grid"
+          role="tabpanel"
+          aria-labelledby="tab-featured"
+        ></div>
+      </section>
+
+      <!-- PROMO BANNERS -->
+      <!-- <section class="container" aria-label="Promotions">
+        <div class="promo-grid">
+          <a class="promo" href="catalog.html?deals=1">
+            <img
+              class="promo-bg"
+              src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1400&h=800&q=75"
+              alt=""
+              onerror="
+                this.onerror = null;
+                this.remove();
+              "
+            />
+            <span class="badge badge-accent">Year-End Sale</span>
+            <h3>Save up to 18% on laptops, phones & audio</h3>
+            <p>
+              Stack it with code <strong>TALA10</strong> for an extra 10% off at
+              checkout. Ends December 31.
+            </p>
+            <span class="btn btn-light" style="align-self: flex-start"
+              >Shop the sale <span data-icon="arrowRight"></span
+            ></span>
+          </a>
+          <div class="promo promo-light">
+            <span class="badge badge-new">Free shipping</span>
+            <h3>Free delivery on any order</h3>
+            <p>
+              No minimum spend this week. Apply the code below in your cart.
+            </p>
+            <div class="code-box">
+              FREESHIP
+              <button
+                class="btn btn-dark btn-sm"
+                type="button"
+                data-copy="FREESHIP"
+              >
+                Copy code
+              </button>
+            </div>
+            <div class="promo-cta">
+              <a href="catalog.html" class="link-arrow"
+                >Start shopping <span data-icon="arrowRight"></span
+              ></a>
+            </div>
+          </div>
+        </div>
+      </section> -->
+
+      <!-- AI RECOMMENDATIONS (emerging technology) -->
+      <!-- <section
+        class="section container"
+        id="ai-picks"
+        aria-labelledby="ai-title"
+      >
+        <div class="ai-panel">
+          <div class="ai-head">
+            <div>
+              <h2 id="ai-title">
+                <span data-icon="sparkles"></span> Tala AI Picks
+                <span class="ai-tag">Prototype · Simulated AI</span>
+              </h2>
+              <p id="ai-subtitle">
+                Personalised recommendations that learn from what you browse,
+                save and add to your cart.
+              </p>
+            </div>
+            <div class="ai-actions">
+              <button
+                class="btn btn-outline btn-sm"
+                type="button"
+                data-ai-explain
+              >
+                <span data-icon="info"></span> How it works
+              </button>
+            </div>
+          </div>
+          <div class="ai-layout">
+            <aside class="ai-profile" aria-labelledby="ai-profile-title">
+              <h3 id="ai-profile-title">Your interest profile</h3>
+              <p>Built from your activity on this device.</p>
+              <div id="ai-bars"></div>
+              <p class="ai-disclaimer">
+                <span data-icon="info"></span
+                ><span
+                  >Rule-based simulation for demonstration, not a trained ML
+                  model. Data stays in your browser.</span
+                >
+              </p>
+            </aside>
+            <div class="product-grid" data-ai-grid></div>
+          </div>
+        </div>
+      </section> -->
+
+      <!-- FLASH DEAL -->
+      <!-- <section class="container" aria-labelledby="deal-title">
+        <div class="deal" id="deal"></div>
+      </section> -->
+
+      <!-- RECENTLY VIEWED -->
+      <section
+        class="container"
+        id="recent"
+        aria-labelledby="recent-title"
+        hidden
+      >
+        <div class="section-head">
+          <div>
+            <h2 id="recent-title">Recently viewed</h2>
+            <p>Pick up where you left off.</p>
+          </div>
+        </div>
+        <div class="product-grid" id="recent-grid"></div>
+      </section>
+
+      <!-- NEWSLETTER -->
+      <!-- <section class="section container" aria-labelledby="news-title">
+        <div class="newsletter">
+          <div>
+            <h2 id="news-title">Get first dibs on flash deals</h2>
+            <p>
+              Join 12,000+ subscribers. One email a week, no spam, unsubscribe
+              anytime.
+            </p>
+          </div>
+          <form class="newsletter-form" id="newsletter-form" novalidate>
+            <div class="field">
+              <label for="news-email" class="sr-only">Email address</label>
+              <input
+                id="news-email"
+                type="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+                aria-describedby="news-error"
+              />
+              <span class="error" id="news-error"></span>
+            </div>
+            <button class="btn btn-dark" type="submit">Subscribe</button>
+          </form>
+        </div>
+      </section> -->
+    </main>
+
+    <footer id="site-footer"></footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/store.js"></script>
+    <script src="js/ai.js"></script>
+    <script src="js/pages/home.js"></script>
+  </body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product Details — Tala Tech</title>
+  <meta name="description" content="Product details, specifications and reviews at Tala Tech.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+
+  <main id="main" class="container">
+    <div id="product-root"></div>
+
+    <section class="section" id="ai-picks" aria-labelledby="ai-title" hidden>
+      <div class="ai-panel">
+        <div class="ai-head">
+          <div>
+            <h2 id="ai-title"><span data-icon="sparkles"></span> You might also like <span class="ai-tag">Tala AI · Simulated</span></h2>
+            <p>Recommended from this product's features and your browsing history. Each card shows why it was picked.</p>
+          </div>
+          <div class="ai-actions">
+            <button class="btn btn-outline btn-sm" type="button" data-ai-explain><span data-icon="info"></span> How it works</button>
+          </div>
+        </div>
+        <div class="product-grid" data-ai-grid></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ai.js"></script>
+  <script src="js/pages/product.js"></script>
+</body>
+</html>

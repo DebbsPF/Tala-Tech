@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop All Gadgets — Tala Tech</title>
+  <meta name="description" content="Browse Tala Tech's full catalogue of audio, wearables, mobile, computing, camera and gaming gadgets.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#results">Skip to products</a>
+  <header id="site-header"></header>
+
+  <main id="main" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li><span aria-current="page" id="crumb-current">Shop All</span></li>
+      </ol>
+    </nav>
+
+    <div class="page-head">
+      <h1 id="page-title">Shop all gadgets</h1>
+      <p id="page-sub">Explore our full range. Use search, filters and sorting to find the right fit.</p>
+    </div>
+
+    <div class="catalog-layout">
+      <!-- FILTERS -->
+      <aside class="filters" id="filters" aria-labelledby="filters-title">
+        <div class="filters-head">
+          <h2 id="filters-title">Filters</h2>
+          <div>
+            <button class="btn btn-ghost btn-sm" type="button" id="clear-filters">Clear all</button>
+            <button class="icon-btn filters-close" type="button" id="filters-close" aria-label="Close filters"><span data-icon="x"></span></button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <label for="catalog-search" class="field-label" style="display:block;margin-bottom:8px">Search within results</label>
+          <div class="search" style="max-width:none">
+            <span data-icon="search" class="search-icon" style="display:inline-flex"></span>
+            <input id="catalog-search" type="search" placeholder="e.g. wireless, 4K, student" style="height:42px;padding-right:14px">
+          </div>
+        </div>
+
+        <fieldset class="filter-group">
+          <legend>Category</legend>
+          <div id="cat-filters"></div>
+        </fieldset>
+
+        <fieldset class="filter-group">
+          <legend>Price range (₱)</legend>
+          <div class="price-inputs">
+            <label class="sr-only" for="min-price">Minimum price</label>
+            <input type="number" id="min-price" min="0" step="100" placeholder="Min" inputmode="numeric">
+            <span class="muted" aria-hidden="true">–</span>
+            <label class="sr-only" for="max-price">Maximum price</label>
+            <input type="number" id="max-price" min="0" step="100" placeholder="Max" inputmode="numeric">
+          </div>
+          <div class="price-presets" id="price-presets">
+            <button type="button" data-min="" data-max="2000">Under ₱2k</button>
+            <button type="button" data-min="2000" data-max="10000">₱2k–10k</button>
+            <button type="button" data-min="10000" data-max="">₱10k+</button>
+          </div>
+        </fieldset>
+
+        <fieldset class="filter-group">
+          <legend>Customer rating</legend>
+          <label class="filter-option"><span><input type="radio" name="rating" value="0" checked> Any rating</span></label>
+          <label class="filter-option"><span><input type="radio" name="rating" value="4.5"> 4.5★ &amp; up</span></label>
+          <label class="filter-option"><span><input type="radio" name="rating" value="4.7"> 4.7★ &amp; up</span></label>
+        </fieldset>
+
+        <fieldset class="filter-group">
+          <legend>Availability &amp; offers</legend>
+          <label class="filter-option"><span><input type="checkbox" id="f-instock"> In stock only</span></label>
+          <label class="filter-option"><span><input type="checkbox" id="f-deals"> On sale</span></label>
+          <label class="filter-option"><span><input type="checkbox" id="f-saved"> My saved items</span><span class="count" id="saved-count">0</span></label>
+        </fieldset>
+      </aside>
+
+      <!-- RESULTS -->
+      <section id="results" aria-labelledby="page-title" tabindex="-1">
+        <div class="toolbar">
+          <div class="toolbar-left">
+            <button class="btn btn-outline btn-sm filter-toggle" type="button" id="filter-toggle" aria-controls="filters" aria-expanded="false"><span data-icon="filter"></span> Filters</button>
+            <p class="result-count" id="result-count" aria-live="polite"></p>
+          </div>
+          <div class="sort-control">
+            <label for="sort">Sort by</label>
+            <select id="sort">
+              <option value="featured">Featured</option>
+              <option value="newest">Newest arrivals</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="rating">Customer rating</option>
+              <option value="popular">Most reviewed</option>
+              <option value="name">Name: A to Z</option>
+            </select>
+          </div>
+        </div>
+        <div class="active-filters" id="active-filters" aria-label="Active filters"></div>
+        <div class="product-grid" id="product-grid"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ai.js"></script>
+  <script src="js/pages/catalog.js"></script>
+</body>
+</html>
